@@ -3,11 +3,25 @@ import {useParams, Link} from "react-router";
 import collabCornerImg from "../assets/collabcorner.png";
 import appmazeImg from "../assets/appmaze.png";
 import unityWroksImg from "../assets/unityworks.png";
+import mechaLinkImg from "../assets/mechalink.jpg"
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 const projectsData = [
   {
     id: 1,
+    name: "MechaLink - Team Project",
+    image: mechaLinkImg,
+    techStack: ["Next JS","Next Auth","React","Socket.io", "Node.js", "Express", "MongoDB", "JWT", "Tailwind"],
+    description:
+      "MechaLink, a full-stack web platform designed to simplify how users find, connect, and communicate with verified mechanics nearby.🎯 Main Goal of the Project-To create a trusted digital connection between users and mechanics.-To reduce the struggle of finding reliable mechanics during emergencies.-To enable real-time communication and service tracking between users and mechanics.-To support local repair businesses by increasing their digital visibility.-To provide AI-based mechanical guidance to help users understand and troubleshoot problems.",
+    liveLink: "https://mecha-link.vercel.app/",
+    githubLink: "https://github.com/Alireja-khan/Mecha-Link",
+    challenges:
+      "Implementing secure authentication , working with Next js",
+    improvements: "AI-powered Matching",
+  },
+  {
+    id: 2,
     name: "CollabCorner",
     image: collabCornerImg,
     techStack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Tailwind"],
@@ -20,7 +34,7 @@ const projectsData = [
     improvements: "Add real-time chat and AI-powered tag suggestions.",
   },
   {
-    id: 2,
+    id: 3,
     name: "UnityWorks",
     image: unityWroksImg,
     techStack: ["React", "Express", "MongoDB", "JWT", "Tailwind", "Firebase"],
@@ -34,7 +48,7 @@ const projectsData = [
       "Implement AI-based event recommendations and introduce an advanced event management dashboard for organizers.",
   },
   {
-    id: 3,
+    id: 4,
     name: "AppMaze",
     image: appmazeImg,
     techStack: [

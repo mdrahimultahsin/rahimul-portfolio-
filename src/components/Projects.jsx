@@ -3,12 +3,21 @@ import { Link } from "react-router";
 import collabCornerImg from "../assets/collabcorner.png"
 import appmazeImg from "../assets/appmaze.png"
 import unityWroksImg from "../assets/unityworks.png"
+import mechaLinkImg from "../assets/mechalink.jpg"
 import { GoArrowUpRight } from "react-icons/go";
 import { FaGithub, FaLaptopCode } from "react-icons/fa";
 import GradientText from "../utils/GradientText";
 const projects = [
   {
     id: 1,
+    name: "MechaLink - Team Project",
+   image: mechaLinkImg,
+    description: "MechaLink, a full-stack web platform designed to simplify how users find, connect, and communicate with verified mechanics nearby.",
+   liveLink: "https://mecha-link.vercel.app/",
+    githubLink: "https://github.com/Alireja-khan/Mecha-Link",
+  },
+  {
+    id: 2,
     name: "CollabCorner",
    image: collabCornerImg,
     description: "CollabCorner is a full-featured MERN stack forum application where users can share ideas, upvote/downvote posts, comment, report content, and more.",
@@ -16,7 +25,7 @@ const projects = [
     githubLink: "https://github.com/mdrahimultahsin/collabCorner-client",
   },
   {
-    id: 2,
+    id: 3,
     name: "UnityWorks",
     image: unityWroksImg,
     description: "A job portal platform with advanced search, filtering, and user-specific dashboards.",
@@ -24,7 +33,7 @@ const projects = [
     githubLink: "https://github.com/mdrahimultahsin/unityWorks-client",
   },
   {
-    id: 3,
+    id: 4,
     name: "AppMaze",
   image: appmazeImg,
     description: "AppMaze is a user-friendly AppStore platform that enables users to explore, install, and review apps. With categorized browsing, trending app sections.",

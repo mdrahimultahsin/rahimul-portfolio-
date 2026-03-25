@@ -66,7 +66,7 @@ const Hero = () => {
 
         <div className="my-6">
           <a
-            href="https://drive.google.com/uc?export=download&id=1d7PTaxkknyetqHPnGfajMkKQHBNF9bst"
+            href="https://drive.google.com/uc?export=download&id=1eMOzOF6lJs3BRAA6qDqd2wDvrXQ9Uwq0"
             target="_blank"
             rel="noopener noreferrer"
           >
